@@ -42,6 +42,7 @@ A curated list of awesome Wikipedia-related frameworks, libraries, software, dat
 * [wtf_wikipedia](https://github.com/spencermountain/wtf_wikipedia) - A JavaScript tool for parsing Wikipedia markup.
 
 ## Web Extensions
+* [WikiGap](https://github.com/reacher-z/WikiGap) - A browser extension that shows additional facts from other-language versions of Wikipedia articles.
 * [Wikiref](https://github.com/zaataylor/wikiref) - A Firefox web extension that makes it easy to extract specific references (text and links) from Wikipedia pages, edit their text content as needed, then export them as JSON.
 
 ## See also

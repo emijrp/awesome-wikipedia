@@ -32,6 +32,7 @@ A curated list of awesome Wikipedia-related frameworks, libraries, software, dat
 
 * [Database dump](http://dumps.wikimedia.org/backup-index.html) - XML dumps for every Wikimedia project. They include metadata and text for every page and edit. Other available datasets are page links, categories, logs, protections and image metadata. Several GB in size.
 * [Page views statistics](http://dumps.wikimedia.org/other/pagecounts-raw/) - Hourly zipped files with page views counts for every page.
+* [PlainTextWikipedia](https://huggingface.co/collections/ffatty/plaintextwikipedia-multilingual-wikipedia-corpora-6b15405a35f8a6a66b46e51f) - Cleaned plain-text article corpora derived from the Wikipedia dumps, one Parquet dataset per language for 200+ languages, with lexical features. Also on Kaggle and archived on Zenodo with DOIs (CC BY-SA).
 
 ## Frameworks and libraries
 
